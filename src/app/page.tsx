@@ -15,7 +15,7 @@ export default function HomePage() {
           <p className="hero-intro">I build web applications and APIs with React, Next.js, Node.js and PostgreSQL.</p>
           <div className="hero-actions"><Link className="button button-primary" href="/projects">View projects <ArrowIcon /></Link><Link className="button button-outline" href="/contact">Get in touch</Link></div>
         </div>
-        <aside className="hero-context" aria-label="Location and current role"><p>Based in <strong>Lagos, Nigeria</strong></p><div><p>Currently at <Link href="/experience">SAHCO <ArrowIcon diagonal size={14} /></Link></p><span>Software development &amp; ICT support</span></div></aside>
+        <aside className="hero-context" aria-label="Location and availability"><p>Based in <strong>Lagos, Nigeria</strong></p><div><p>Available <strong>immediately</strong></p><span>Full-stack developer · Open to graduate and junior roles</span></div></aside>
       </section>
       <section className="shell home-section selected-work" aria-labelledby="selected-work-heading">
         <div className="section-top"><h2 id="selected-work-heading">Selected projects</h2><Link className="text-link" href="/projects">All projects <ArrowIcon size={15} /></Link></div>

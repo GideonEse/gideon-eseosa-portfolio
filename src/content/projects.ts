@@ -27,7 +27,7 @@ export const projects: Project[] = [
       "A customer storefront and administration tools for an agricultural marketplace, backed by a Node.js API and PostgreSQL.",
     role: "Full-stack developer",
     context:
-      "This case study covers the ehijene-farm implementation. An earlier MongoDB marketplace explored the same product space and is not presented as a separate flagship project.",
+      "This case study covers the ehijene-farm implementation. An earlier MongoDB marketplace explored the same product space and is not presented as a separate flagship project. Payments run in test mode with Paystack; no real transactions take place.",
     built: [
       "Customer signup and login, product browsing, cart, checkout, order success and order history flows.",
       "Administrative areas for products, orders, customers, reporting and store settings.",
@@ -58,29 +58,33 @@ export const projects: Project[] = [
     slug: "kynexa",
     number: "02",
     title: "Kynexa",
-    category: "Collaborative event platform prototype",
+    category: "Event ticketing & management platform · Live beta",
     summary:
-      "A client-side event experience for attendees and planners, implemented collaboratively from a group Figma design.",
-    role: "Frontend developer — team contributor",
+      "A full-stack event ticketing and management platform for attendees and planners, running as a live external beta with a working backend and test-mode payments.",
+    role: "Full-stack developer — team contributor",
     context:
-      "Kynexa is a collaborative frontend prototype. The product includes attendee and planner views; it does not have a production backend in the audited version.",
+      "Kynexa is a live external beta for event ticketing and management with attendee and planner views, backed by a Fastify/TypeScript API, Prisma, Neon PostgreSQL, and Cloudflare Workers. Payments run in test mode with Paystack; no real transactions take place.",
     built: [
-      "Initial application scaffold, landing page, AppShell, navigation, pathname-based routing logic and CSS.",
-      "Role-specific Create Account work and a Forgot Password page in the project history.",
-      "Frontend implementation from a Figma design produced as a group project.",
+      "Full-stack ticketing platform (React/Vite, Fastify/TypeScript, Prisma) deployed across Cloudflare Workers and Neon PostgreSQL, with Paystack checkout in test mode.",
+      "Initial application scaffold, landing page, AppShell, navigation, client-side routing, ticket checkout, role-specific registration and password recovery.",
+      "Verified with 2,200+ automated tests across backend (1,845), frontend (360), Playwright Chromium E2E (25), HTTP regression and database concurrency suites.",
     ],
     decisions: [
       {
         title: "Keep roles visible in the interface",
         text: "The frontend separates attendee and planner journeys and includes role-specific account creation. Navigation uses custom pathname and popstate logic rather than React Router.",
       },
+      {
+        title: "Test checkout and concurrency end to end",
+        text: "Backend, frontend, Playwright E2E, HTTP regression and database concurrency suites verify ticket checkout and booking integrity before beta releases.",
+      },
     ],
-    stack: ["React", "Vite", "JavaScript", "CSS", "Figma"],
+    stack: ["React", "Vite", "TypeScript", "Fastify", "Prisma", "PostgreSQL", "Cloudflare Workers", "Paystack", "Figma"],
     images: [
-      { src: "/projects/kynexa-event-creation.png", width: 1440, height: 900, alt: "Kynexa create-event form and navigation", caption: "Planner event-creation interface in the frontend prototype." },
-      { src: "/projects/kynexa-planner-dashboard.png", width: 1440, height: 1033, alt: "Kynexa planner dashboard", caption: "Planner dashboard. All events and metrics in this prototype capture are demo data." },
+      { src: "/projects/kynexa-event-creation.png", width: 1440, height: 900, alt: "Kynexa create-event form and navigation", caption: "Planner event-creation interface in Kynexa." },
+      { src: "/projects/kynexa-planner-dashboard.png", width: 1440, height: 1033, alt: "Kynexa planner dashboard", caption: "Planner dashboard. All events and metrics in this capture are demo data." },
     ],
-
+    live: "https://staging.kynexa.workers.dev",
   },
   {
     slug: "smart-attendance",

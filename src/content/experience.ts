@@ -2,7 +2,7 @@ export const experience = [
   {
     company: "SAHCO",
     role: "Software Developer / ICT Support — NYSC",
-    period: "Apr 2026–Present",
+    period: "Mar 2026–Dec 2026",
     description:
       "Work across REST API-related development for an internal medical clinic platform and practical ICT support for workplace systems.",
     details: [
